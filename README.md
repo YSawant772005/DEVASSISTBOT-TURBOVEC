@@ -56,8 +56,8 @@ Or launch both together on Windows using `.\start-demo.ps1` / `start-demo.bat`.
 - Scanned image-only PDFs without embedded text are rejected with a clear error message.
 
 
-## My Role & Product Management Contributions (@YSawant772005)
+## My Role & Product Decisions (@YSawant772005)
 
-- **Role:** Product Builder & AI Systems Owner (MVP Scoping -> Vector Engine Trade-off -> Guardrails)
-- **Intentional MVP Simplicity:** Scoped as a zero-DB, zero-Docker, single-command tool (start-demo.ps1) so developers can query private docs in seconds rather than managing heavy infrastructure.
-- **Accuracy-Preserving Upgrade:** When upgrading FAISS to 4-bit quantized TurboVec, noticed approximate quantization scores could degrade chunk ranking—added exact loat32 re-scoring over the shortlist (ackend/app/services/vector_store.py) to keep cosine-ranking fidelity intact.
+- **What I Owned:** Product scoping, vector-search upgrade, security boundaries, and testing.
+- **Built for Zero Friction:** Scoped as a simple 1-command local tool (no Docker or external database needed) so developers can upload SDK docs and start asking questions in seconds.
+- **Protecting Answer Quality:** When switching from FAISS to 4-bit compressed `TurboVec` search, I added an exact math re-check on the top matches (`vector_store.py`) so faster search wouldn't lower answer quality.
